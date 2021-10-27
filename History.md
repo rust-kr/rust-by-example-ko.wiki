@@ -1,0 +1,1 @@
+![기존 번역작업 하신 분께 연락드림](https://user-images.githubusercontent.com/45897/139163677-ceb34a52-14e9-4af7-a863-22e451049f02.png | width=100)
